@@ -46,6 +46,28 @@ Known gaps (to match backlog work):
 - Unit test skeleton exists and tests for core behavior are implemented.
 - All tests pass locally.
 - Code is readable and consistent (naming, formatting).
+- Each backlog item is delivered as its own commit.
+
+## Branching and commits (workshop flow)
+
+Create a team branch and commit each backlog item separately.
+
+Create a branch:
+```bash
+git checkout -b team/<teamname>
+```
+
+Commit each backlog item:
+```bash
+git status
+git add .
+git commit -m "Backlog: <item>"
+```
+
+Push the branch:
+```bash
+git push -u origin team/<teamname>
+```
 
 ## Run examples
 
