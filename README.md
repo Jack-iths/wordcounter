@@ -7,6 +7,9 @@ Folders:
 - `javascript/`
 - `python/`
 
+Files:
+- README.md
+
 Current behavior (all languages):
 - Reads text from CLI args or stdin.
 - Splits words using a single space.
