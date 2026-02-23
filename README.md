@@ -1,5 +1,5 @@
 # iths-word-counter
-
+Chips och cola
 Base projects for a workshop on Scrum and backlog prioritization. The code is intentionally naive so teams can improve it through the backlog items.
 
 Folders:
