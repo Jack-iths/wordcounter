@@ -6,6 +6,7 @@ Folders:
 - `java/`
 - `javascript/`
 - `python/`
+- `csharp/`
 
 Files:
 - README.md
@@ -99,6 +100,14 @@ python3 main.py "Hello world hello"
 echo "Hello   world" | python3 main.py
 ```
 
+C#:
+```bash
+cd csharp
+dotnet run -- "Hello world hello"
+# or
+echo "Hello   world" | dotnet run
+```
+
 
 ## Running tests
 
@@ -119,4 +128,10 @@ Python:
 ```bash
 cd python
 python3 -m unittest discover -s tests
+```
+
+C#:
+```bash
+cd csharp
+dotnet run --project tests
 ```
